@@ -4,11 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>Document</title>
   </head>
   <body>
     <div class="container">
-      <div class="title">Calculator</div>
       <div class="display-section">
         <div class="current-display"></div>
         <div class="previous-display"></div>
@@ -16,25 +21,31 @@
 
       <div class="buttons-section">
         <div class="grid">
-          <button class="number-btn" id="btn_1">1</button>
-          <button class="number-btn" id="btn_2">2</button>
-          <button class="number-btn" id="btn_3">3</button>
-          <button class="number-btn" id="btn_4">4</button>
-          <button class="number-btn" id="btn_5">5</button>
-          <button class="number-btn" id="btn_6">6</button>
-          <button class="number-btn" id="btn_7">7</button>
-          <button class="number-btn" id="btn_8">8</button>
-          <button class="number-btn" id="btn_9">9</button>
-          <button class="number-btn" id="btn_0">0</button>
-          <button class="value" id="btn_dot">.</button>
-          <button class="value" id="btn_AC">AC</button>
-          <button class="value" id="plus">+</button>
-          <button class="value" id="minus">-</button>
-          <button class="value" id="mul">X</button>
-          <button class="value" id="div">÷</button>
-          <button class="value" id="backspace">⌫</button>
-          <button class="value" id="percent">%</button>
-          <button class="value" id="equals">=</button>
+          <button class="value" id="btn_AC" data-value="AC">AC</button>
+          <button class="value" id="percent" data-value="%">%</button>
+          <button class="value" id="mul" data-value="*">X</button>
+          <button class="value" id="div" data-value="/">÷</button>
+
+          <button class="number-btn" id="btn_7" data-value="7">7</button>
+          <button class="number-btn" id="btn_8" data-value="8">8</button>
+          <button class="number-btn" id="btn_9" data-value="9">9</button>
+          <button class="value" id="minus" data-value="-">-</button>
+
+          <button class="number-btn" id="btn_4" data-value="4">4</button>
+          <button class="number-btn" id="btn_5" data-value="5">5</button>
+          <button class="number-btn" id="btn_6" data-value="6">6</button>
+          <button class="value" id="plus" data-value="+">+</button>
+
+          <button class="number-btn" id="btn_1" data-value="1">1</button>
+          <button class="number-btn" id="btn_2" data-value="2">2</button>
+          <button class="number-btn" id="btn_3" data-value="3">3</button>
+          <button class="value" id="equals" data-value="=">=</button>
+
+          <button class="value" id="btn_dot" data-value=".">.</button>
+          <button class="value" id="btn_0" data-value="0">0</button>
+          <button class="value" id="backspace" data-value="backspace">
+            <i class="fa-solid fa-delete-left"></i>
+          </button>
         </div>
       </div>
     </div>
