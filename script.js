@@ -1,5 +1,7 @@
 // s-1: selecting all buttons //
 const buttons = document.querySelectorAll("button");
+const previousDisplay = document.querySelector(".previous-display");
+const currentDisplay = document.querySelector(".current-display");
 
 // s-2 : Add EventListeners for all the buttons
 // buttons.forEach((btn) => {
@@ -19,19 +21,22 @@ buttons.forEach((btn) => {
     // STEP 4 - writing the calculation for = //
     if (value === "=") {
       currentInput = eval(currentInput);
-      display.textContent = currentInput;
+      currentDisplay.textContent = currentInput;
+
       // STEP 5 - Handling AC functionality//
     } else if (value === "AC") {
       currentInput = "";
-      display.textContent = "";
+      previousDisplay.textContent = "";
+      currentDisplay.textContent = "";
       console.log("values are cleared!!!");
+
       // STEP 6 - Handling backspace functionality //
     } else if (value === "backspace") {
       currentInput = currentInput.slice(0, -1);
-      display.textContent = currentInput;
+      previousDisplay.textContent = currentInput;
     } else {
       currentInput += value;
-      display.textContent = currentInput;
+      previousDisplay.textContent = currentInput;
     }
   });
 });
