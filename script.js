@@ -25,6 +25,10 @@ buttons.forEach((btn) => {
       currentInput = "";
       display.textContent = "";
       console.log("values are cleared!!!");
+      // STEP 6 - Handling backspace functionality //
+    } else if (value === "backspace") {
+      currentInput = currentInput.slice(0, -1);
+      display.textContent = currentInput;
     } else {
       currentInput += value;
       display.textContent = currentInput;
