@@ -14,10 +14,15 @@ const display = document.querySelector(".current-display");
 
 buttons.forEach((btn) => {
   btn.addEventListener("click", () => {
-    console.log(btn.dataset.value);
-
     const value = btn.dataset.value;
-    currentInput += value;
-    display.textContent = currentInput;
+
+    // STEP 4 - writing the calculation for = //
+    if (value === "=") {
+      currentInput = eval(currentInput);
+      display.textContent = currentInput;
+    } else {
+      currentInput += value;
+      display.textContent = currentInput;
+    }
   });
 });
