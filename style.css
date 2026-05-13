@@ -49,6 +49,10 @@ body {
   border-radius: 0.5rem;
 }
 
+.current-display {
+  color: var(--white);
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

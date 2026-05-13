@@ -20,6 +20,11 @@ buttons.forEach((btn) => {
     if (value === "=") {
       currentInput = eval(currentInput);
       display.textContent = currentInput;
+      // STEP 5 - Handling AC functionality//
+    } else if (value === "AC") {
+      currentInput = "";
+      display.textContent = "";
+      console.log("values are cleared!!!");
     } else {
       currentInput += value;
       display.textContent = currentInput;
